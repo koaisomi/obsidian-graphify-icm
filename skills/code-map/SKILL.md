@@ -24,11 +24,11 @@ Needs the `graphify` command (`uv tool install graphifyy`). With no graph, trace
 1. **Graph.** In the code folder run `graphify update .`. Add `graphify-out/` to `.git/info/exclude`. Done when `graphify-out/graph.json` exists.
 2. **Pick areas.** Ask the owner which two areas they change most. Map those two only.
 3. **Write one card per area** from [templates/map-card.md](templates/map-card.md). Start with `graphify explain <Name>` and `graphify affected <Name>`.
-4. **Search past the graph.** The graph sees imports and calls. Search by hand for the area's names, hosts and strings in CSS, deploy and header config, page text, static files, tests and privacy or terms pages. Done when each of those six is listed in the card as a hit or as checked and clear.
+4. **Search past the graph.** The graph sees imports and calls. Search by hand for the area's names, hosts and strings, and for the words it promises (times, hours, time zone, prices, limits), in CSS, deploy and header config, page text, static files, tests and privacy or terms pages. Done when each of those six is listed in the card as a hit or as checked and clear.
 5. **Write the entry** from [templates/entry-map.md](templates/entry-map.md). It routes and holds no content.
 6. **Cold test** (below).
 
-Every claim in a card carries a `path:line` you opened, and the card names the commit it was checked at.
+Every claim and every hit in a card carries a `path:line` you opened: a reader can only open what is cited, so "the terms page" alone is a miss. The card names the commit it was checked at.
 
 ## Use
 
