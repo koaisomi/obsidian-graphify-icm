@@ -17,9 +17,20 @@ flowchart LR
 
 ## Status
 
-Early. Piloted on one real site. The cold test (a fresh session answering from the map alone) has **not been run yet**, so treat the benefit as unproven.
+Early. Piloted on one real site. The cold test (a fresh agent answering from the map alone) was run **twice on 2026-12-07 and failed both times** under the strict rule, so treat the benefit as unproven.
 
-The pilot did show one thing: the graph misses CSS, deploy config, page text and static files, and the important findings were there. The skill makes that hand search a required step.
+| Run | Result | Missed |
+|---|---|---|
+| 1 | fail | a page the card named without giving its file path |
+| 2 | fail | page text repeating a promise and time zone, which the card never listed |
+
+The readers were not fully cold: project instruction files loaded automatically.
+
+What this suggests:
+
+- Give a file path for every hit. A reader limited to cited files cannot open "the terms page".
+- Search for the words a feature promises (times, hours, time zone), not only its names. The graph misses page text, CSS and deploy config.
+- Refresh the card before testing. Cited line numbers drifted within a day.
 
 ## Install
 
