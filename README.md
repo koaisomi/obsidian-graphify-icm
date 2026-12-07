@@ -17,12 +17,13 @@ flowchart LR
 
 ## Status
 
-Early. Piloted on one real site. The cold test (a fresh agent answering from the map alone) was run **twice on 2026-12-07 and failed both times** under the strict rule, so treat the benefit as unproven.
+Early. Piloted on one real site. The cold test (a fresh agent answering from the map alone) was run **three times on 2026-12-07: two fails, then a pass** under the strict rule. That is one question on one site, with the card improved after each fail, so treat the benefit as unproven.
 
 | Run | Result | Missed |
 |---|---|---|
 | 1 | fail | a page the card named without giving its file path |
 | 2 | fail | page text repeating a promise and time zone, which the card never listed |
+| 3 | pass | nothing found missing; the reader still spotted places where the card was too narrow, by reading the files it cited |
 
 The readers were not fully cold: project instruction files loaded automatically.
 
